@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Line Of Flight — Change Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #FDFCFA;
+            color: #222;
+            min-height: 100vh;
+        }
+
+        .page {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 100px 32px 80px;
+        }
+
+        header {
+            margin-bottom: 80px;
+        }
+
+        .logo {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #2D4A3E;
+            margin-bottom: 8px;
+        }
+
+        .tagline {
+            font-family: 'Crimson Pro', serif;
+            font-size: 18px;
+            font-style: italic;
+            color: #666;
+        }
+
+        .statement {
+            font-family: 'Crimson Pro', serif;
+            font-size: 32px;
+            line-height: 1.4;
+            font-weight: 400;
+            margin-bottom: 60px;
+            max-width: 620px;
+        }
+
+        .statement em {
+            color: #2D4A3E;
+            font-style: normal;
+            font-weight: 500;
+        }
+
+        .body-text {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 14px;
+            line-height: 1.8;
+            color: #444;
+        }
+
+        .body-text p {
+            margin-bottom: 20px;
+            max-width: 580px;
+        }
+
+        .divider {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin: 48px 0;
+            color: #2D4A3E;
+        }
+
+        .divider::before,
+        .divider::after {
+            content: '';
+            height: 1px;
+            background: #2D4A3E;
+            opacity: 0.3;
+        }
+
+        .divider::before {
+            width: 24px;
+        }
+
+        .divider::after {
+            flex: 1;
+            max-width: 100px;
+        }
+
+        .divider span {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+        }
+
+        .project-highlight {
+            background: linear-gradient(135deg, #2D4A3E08, #2D4A3E12);
+            border-left: 3px solid #2D4A3E;
+            padding: 24px 28px;
+            margin: 40px 0;
+        }
+
+        .project-highlight h3 {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 14px;
+            font-weight: 500;
+            color: #2D4A3E;
+            margin-bottom: 8px;
+        }
+
+        .project-highlight h3 a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .project-highlight h3 a:hover {
+            text-decoration: underline;
+        }
+
+        .project-highlight p {
+            font-family: 'Crimson Pro', serif;
+            font-size: 18px;
+            line-height: 1.5;
+            color: #333;
+            margin: 0;
+        }
+
+        nav {
+            margin-top: 60px;
+            padding-top: 32px;
+            border-top: 1px solid #e8e6e2;
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 13px;
+            color: #2D4A3E;
+            text-decoration: none;
+            padding-bottom: 4px;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s;
+        }
+
+        nav a:hover {
+            border-bottom-color: #2D4A3E;
+        }
+
+        footer {
+            margin-top: 80px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            color: #999;
+        }
+
+        footer .location {
+            color: #2D4A3E;
+        }
+
+        .sig {
+            font-family: 'Crimson Pro', serif;
+            font-style: italic;
+            font-size: 16px;
+            color: #666;
+            margin-top: 40px;
+        }
+
+        .sig a {
+            color: #2D4A3E;
+            text-decoration: none;
+        }
+
+        .sig a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            .page {
+                padding: 60px 24px 60px;
+            }
+            .statement {
+                font-size: 26px;
+            }
+            nav {
+                gap: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <header>
+            <div class="logo">Line Of Flight</div>
+            <div class="tagline">Change Intelligence</div>
+        </header>
+
+        <p class="statement">
+            <em>Change intelligence</em> is the practice of sensing what's actually happening during organisational transformation.
+        </p>
+
+        <div class="body-text">
+            <p>Continuous visibility into adoption trajectories, resistance patterns, and the distance between intention and action. Evidence over assumption. Trajectories over snapshots.</p>
+            
+            <p>This is a research and product studio building the instruments for that practice.</p>
+        </div>
+
+        <div class="divider"><span>Current Work</span></div>
+
+        <div class="project-highlight">
+            <h3><a href="./CHANGEOS/">ChangeOS</a></h3>
+            <p>A sensing platform that surfaces adoption risks, attrition signals, and say/do gaps — making visible what matters for change to stick.</p>
+        </div>
+
+        <div class="body-text">
+            <p>The methodology draws on 15 years in Aotearoa's public sector institutions, a Master's in Change & Organisational Resilience, and original research into AI-augmented practice.</p>
+            
+            <p>Resistance is signal.</p>
+        </div>
+
+        <p class="sig">— <a href="bio.html">Jonathon Kelso</a>, Gisborne</p>
+
+        <nav>
+            <a href="projects.html">Projects</a>
+            <a href="writing.html">Writing</a>
+            <a href="research.html">Research</a>
+            <a href="bio.html">Bio</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <footer>
+            <span class="location">Aotearoa New Zealand</span> · hello@lineofflight.co.nz
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects — Line Of Flight</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #FDFCFA;
+            color: #222;
+            min-height: 100vh;
+        }
+
+        .page {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 100px 32px 80px;
+        }
+
+        header {
+            margin-bottom: 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .logo {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #2D4A3E;
+            text-decoration: none;
+        }
+
+        .logo:hover {
+            opacity: 0.7;
+        }
+
+        .back {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            color: #888;
+            text-decoration: none;
+        }
+
+        .back:hover {
+            color: #2D4A3E;
+        }
+
+        .page-title {
+            font-family: 'Crimson Pro', serif;
+            font-size: 14px;
+            font-style: italic;
+            color: #888;
+            margin-bottom: 32px;
+        }
+
+        h1 {
+            font-family: 'Crimson Pro', serif;
+            font-size: 32px;
+            font-weight: 500;
+            line-height: 1.3;
+            margin-bottom: 24px;
+            max-width: 580px;
+        }
+
+        .intro {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 14px;
+            line-height: 1.8;
+            color: #444;
+            margin-bottom: 48px;
+            max-width: 580px;
+        }
+
+        .project {
+            border-top: 1px solid #e8e6e2;
+            padding: 40px 0;
+        }
+
+        .project:last-of-type {
+            border-bottom: 1px solid #e8e6e2;
+        }
+
+        .project-status {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .status-active {
+            color: #2D4A3E;
+        }
+
+        .status-ongoing {
+            color: #7A6F5D;
+        }
+
+        .status-upcoming {
+            color: #888;
+        }
+
+        .project h2 {
+            font-family: 'Crimson Pro', serif;
+            font-size: 24px;
+            font-weight: 500;
+            margin-bottom: 12px;
+        }
+
+        .project h2 a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .project h2 a:hover {
+            color: #2D4A3E;
+        }
+
+        .project-desc {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 14px;
+            line-height: 1.7;
+            color: #555;
+            margin-bottom: 16px;
+            max-width: 560px;
+        }
+
+        .project-meta {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            color: #888;
+        }
+
+        .project-link {
+            display: inline-block;
+            margin-top: 16px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 13px;
+            color: #2D4A3E;
+            text-decoration: none;
+            padding-bottom: 2px;
+            border-bottom: 1px solid #2D4A3E;
+        }
+
+        .project-link:hover {
+            opacity: 0.7;
+        }
+
+        nav.footer-nav {
+            margin-top: 60px;
+            padding-top: 32px;
+            border-top: 1px solid #e8e6e2;
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        nav.footer-nav a {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 13px;
+            color: #2D4A3E;
+            text-decoration: none;
+            padding-bottom: 4px;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s;
+        }
+
+        nav.footer-nav a:hover {
+            border-bottom-color: #2D4A3E;
+        }
+
+        footer {
+            margin-top: 80px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            color: #999;
+        }
+
+        footer .location {
+            color: #2D4A3E;
+        }
+
+        @media (max-width: 600px) {
+            .page {
+                padding: 60px 24px 60px;
+            }
+            h1 {
+                font-size: 26px;
+            }
+            nav.footer-nav {
+                gap: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <header>
+            <a href="index.html" class="logo">Line Of Flight</a>
+            <a href="index.html" class="back">← Back</a>
+        </header>
+
+        <div class="page-title">Projects</div>
+
+        <h1>Current Work</h1>
+        
+        <p class="intro">Instruments for change intelligence — sensing what's happening, understanding what it means, seeing what's coming.</p>
+
+        <div class="project">
+            <div class="project-status status-active">Active Development</div>
+            <h2><a href="./CHANGEOS/">ChangeOS</a></h2>
+            <p class="project-desc">A sensing platform for organisational change. Surfaces adoption trajectories, attrition signals, and say/do gaps through continuous analysis rather than periodic assessment.</p>
+            <p class="project-meta">React · Claude API · Lens Framework</p>
+            <a href="./CHANGEOS/" class="project-link">View Project →</a>
+        </div>
+
+        <div class="project">
+            <div class="project-status status-ongoing">Ongoing</div>
+            <h2><a href="research.html">AI-Augmented Practice Research</a></h2>
+            <p class="project-desc">Research into how AI tools expand change practice capability — sensing at scale, pattern recognition, synthesis. Includes the "Curating the Augmented Change Craft" framework and ACCEPTANCE methodology.</p>
+            <p class="project-meta">Research · Framework Development</p>
+            <a href="research.html" class="project-link">View Research →</a>
+        </div>
+
+        <div class="project">
+            <div class="project-status status-upcoming">Upcoming</div>
+            <h2>Weekly Brief Engine</h2>
+            <p class="project-desc">Automated synthesis of change signals into structured situation reports. Processes unstructured inputs — meeting notes, survey comments, corridor conversations — into coherent intelligence.</p>
+            <p class="project-meta">In Design</p>
+        </div>
+
+        <div class="project">
+            <div class="project-status status-upcoming">Upcoming</div>
+            <h2>Lens Library</h2>
+            <p class="project-desc">Open collection of analytical lenses for change sensing. Sensing, diagnostic, predictive, and meta lenses with documented methodology and application patterns.</p>
+            <p class="project-meta">In Design</p>
+        </div>
+
+        <nav class="footer-nav">
+            <a href="writing.html">Writing</a>
+            <a href="research.html">Research</a>
+            <a href="bio.html">Bio</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <footer>
+            <span class="location">Gisborne, Aotearoa New Zealand</span>
+        </footer>
+    </div>
+</body>
+</html>
